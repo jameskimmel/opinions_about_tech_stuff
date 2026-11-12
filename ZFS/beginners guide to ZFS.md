@@ -9,5 +9,5 @@ Beginner's Guide to ZFS:
 - Install as much RAM as possible and set the zfs_arc_max value. You should never have empty RAM.
 - If you need a special vdev, add it before moving data to your pool.
 - Don’t use L2ARC or SLOG from the start. There's a high chance your workload won’t need them. If needed, you can still add them later.
-- SLOG speeds up sync writes only, never async writes. Async writes are "chached" in 5s transaction groups in RAM already.
+- SLOG speeds up sync writes only, never async writes. Async writes are "cached" in 5s transaction groups in RAM already.
 - Don't use CoW on top of CoW by either putting qcow in a zvol or using zfs in a VM guest. 
